@@ -110,17 +110,26 @@ You can run multiple sources at the same time. Each source points to the same wi
 
 ## 7) QR Code creation and download
 
-Each custom source can include an optional QR Code.
+The **Website** source (SRC-01) gets its QR Code automatically when your Spark is set up. For your Primary Spark, this is the QR Code shown in the **Share your Spark** card in the left sidebar of your dashboard. See [How to Use My Spark](/guides/how-to-use-my-spark).
+
+Custom sources can add a QR Code here.
 
 - You can generate a QR Code during source creation with **Generate QR Code automatically**.
 - You can also generate it later using the **Generate** button in the QR Code column.
-- Once generated, use **Download** in the QR Code column to save the PNG.
-- The QR Code is also accessible from the source's Edit slide-over.
 - Each QR Code encodes the source's full Tracking URL, so scans launch the widget with the correct source attribution.
-- The QR Code uses your organization-specific brand color for visual consistency.
+
+**Download options**
+
+Open the source's Edit slide-over to choose how to download its QR Code:
+
+- **Color**: your brand color or black. Black is the safest choice for outdoor signs and truck graphics.
+- **Download QR**: saves a 2000 × 2000 pixel PNG.
+- **SVG for sign shops**: saves a vector file that prints sharply at any size.
+
+The **Download** link in the QR Code column saves the PNG in your brand color.
 
 <Note>
-Downloaded QR files follow this format: `<OrgName>-<SourceName>-v<widget_version>-s<source_code>-QR.png` (for example, `Spark360-Facebook-Ads-v01-s02-QR.png`).
+Downloaded QR files follow this format: `<OrgName>-<SourceName>-v<widget_version>-s<source_code>-QR.png` (or `.svg`). When you choose black, `-black` is added before the extension (for example, `Spark360-Facebook-Ads-v01-s02-QR.png` or `Spark360-Facebook-Ads-v01-s02-QR-black.svg`).
 </Note>
 
 ![Lead Source Tracking page showing custom sources with QR Code download links available.](/images/lead-tracking/lead-source-tracking-qr-code.png)
